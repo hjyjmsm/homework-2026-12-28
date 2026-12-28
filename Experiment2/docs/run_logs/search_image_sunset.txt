@@ -1,0 +1,15 @@
+[提示] 项目路径含中文，ChromaDB 在中文路径下无法持久化，向量库自动存放于: C:\Users\dell\AppData\Local\LocalMultimodalAgent\data
+查询: 海边的日落
+最匹配的 5 张图像:
+
+[1] 000000000520.jpg   相似度: 0.2493   尺寸: 640x480
+    路径: d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\images\coco128\images\train2017\000000000520.jpg
+[2] 000000000404.jpg   相似度: 0.2251   尺寸: 426x640
+    路径: d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\images\coco128\images\train2017\000000000404.jpg
+[3] 000000000359.jpg   相似度: 0.2223   尺寸: 500x332
+    路径: d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\images\coco128\images\train2017\000000000359.jpg
+[4] 000000000315.jpg   相似度: 0.2212   尺寸: 640x427
+    路径: d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\images\coco128\images\train2017\000000000315.jpg
+[5] 000000000400.jpg   相似度: 0.2197   尺寸: 638x640
+    路径: d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\images\coco128\images\train2017\000000000400.jpg
+

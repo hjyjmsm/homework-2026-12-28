@@ -1,0 +1,19 @@
+[提示] 项目路径含中文，ChromaDB 在中文路径下无法持久化，向量库自动存放于: C:\Users\dell\AppData\Local\LocalMultimodalAgent\data
+查询: Transformer 的核心架构是什么？
+最相关的 3 篇论文:
+
+[1] 11_Attention_Is_All_You_Need.pdf
+    相似度: 0.6231 | 最佳片段位置: 第 3 页
+    路径: d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\papers_corpus\nlp\11_attention_is_all_you_need.pdf
+    片段: Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively. 3.1 Encoder and Decoder Stacks Encoder: The encoder is composed of a stack of N = 6 identical layers. Each layer has two sub-layers. The first is a multi-head self-attention mechanism, and the second is a simpl …
+
+[2] 02_An_Image_is_Worth_16x16_Words_Transformers_for_Image_Recognition_at_Sc.pdf
+    相似度: 0.5716 | 最佳片段位置: 第 1 页
+    路径: d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\papers_corpus\cv\02_an_image_is_worth_16x16_words_transformers_for_image_recognition_at_sc.pdf
+    片段: resources to train.1 1 INTRODUCTION Self-attention-based architectures, in particular Transformers (Vaswani et al., 2017), have become the model of choice in natural language processing (NLP). The dominant approach is to pre-train on a large text corpus and then ﬁne-tune on a smaller task-speciﬁc dataset (Devlin et al., 2019). Thanks to Transformers’ computational efﬁciency and scalability, it has become possible to …
+
+[3] 04_End-to-End_Object_Detection_with_Transformers.pdf
+    相似度: 0.5687 | 最佳片段位置: 第 6-7 页
+    路径: d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\papers_corpus\cv\04_end-to-end_object_detection_with_transformers.pdf
+    片段: to the detection community. Backbone. Starting from the initial image ximg ∈R3×H0×W0 (with 3 color channels2), a conventional CNN backbone generates a lower-resolution activation map f ∈RC×H×W . Typical values we use are C = 2048 and H, W = H0 32 , W0 32 . Transformer encoder. First, a 1x1 convolution reduces the channel dimension of the high-level activation map f from C to a smaller dimension d. creating a new feat …
+

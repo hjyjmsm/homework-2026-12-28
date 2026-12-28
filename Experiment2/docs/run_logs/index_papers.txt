@@ -1,0 +1,57 @@
+[提示] 项目路径含中文，ChromaDB 在中文路径下无法持久化，向量库自动存放于: C:\Users\dell\AppData\Local\LocalMultimodalAgent\data
+[  1/50] 已索引: 01_Deep_Residual_Learning_for_Image_Recognition.pdf -> 57 块 / 12 页
+[  2/50] 已索引: 02_An_Image_is_Worth_16x16_Words_Transformers_for_Image_Recognition_at_Sc.pdf -> 62 块 / 22 页
+[  3/50] 已索引: 03_You_Only_Look_Once_Unified_Real-Time_Object_Detection.pdf -> 41 块 / 10 页
+[  4/50] 已索引: 04_End-to-End_Object_Detection_with_Transformers.pdf -> 61 块 / 26 页
+[  5/50] 已索引: 05_Mask_R-CNN.pdf -> 56 块 / 12 页
+[  6/50] 已索引: 06_Masked_Autoencoders_Are_Scalable_Vision_Learners.pdf -> 55 块 / 14 页
+[  7/50] 已索引: 08_DINOv3.pdf -> 206 块 / 67 页
+[  8/50] 已索引: 09_Segment_Anything.pdf -> 157 块 / 30 页
+[  9/50] 已索引: 10_SAM_3_Segment_Anything_with_Concepts.pdf -> 272 块 / 78 页
+[ 10/50] 已索引: 27_Florence-2_Advancing_a_Unified_Representation_for_a_Variety_of_Vision_.pdf -> 107 块 / 35 页
+[ 11/50] 已索引: 49_V-JEPA_2_1_Unlocking_Dense_Features_in_Video_Self-Supervised_Learning.pdf -> 115 块 / 37 页
+[ 12/50] 已索引: 45_RT-2_Vision-Language-Action_Models_Transfer_Web_Knowledge_to_Robotic_C.pdf -> 76 块 / 26 页
+[ 13/50] 已索引: 46_OpenVLA_An_Open-Source_Vision-Language-Action_Model.pdf -> 126 块 / 37 页
+[ 14/50] 已索引: 47_π₀_A_Vision-Language-Action_Flow_Model_for_General_Robot_Control.pdf -> 81 块 / 17 页
+[ 15/50] 已索引: 50_Qwen-VLA_Unifying_Vision-Language-Action_Modeling_across_Tasks_Environ.pdf -> 115 块 / 34 页
+[ 16/50] 已索引: 31_Auto-Encoding_Variational_Bayes.pdf -> 39 块 / 14 页
+[ 17/50] 已索引: 32_Generative_Adversarial_Networks.pdf -> 27 块 / 9 页
+[ 18/50] 已索引: 33_Denoising_Diffusion_Probabilistic_Models.pdf -> 50 块 / 25 页
+[ 19/50] 已索引: 34_Denoising_Diffusion_Implicit_Models.pdf -> 55 块 / 22 页
+[ 20/50] 已索引: 35_High-Resolution_Image_Synthesis_with_Latent_Diffusion_Models.pdf -> 93 块 / 45 页
+[ 21/50] 已索引: 36_Scalable_Diffusion_Models_with_Transformers.pdf -> 52 块 / 25 页
+[ 22/50] 已索引: 37_Flow_Matching_for_Generative_Modeling.pdf -> 59 块 / 28 页
+[ 23/50] 已索引: 38_Flow_Straight_and_Fast_Learning_to_Generate_and_Transfer_Data_with_Rec.pdf -> 105 块 / 41 页
+[ 24/50] 已索引: 39_Wan_Open_and_Advanced_Large-Scale_Video_Generative_Models.pdf -> 159 块 / 60 页
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+[ 25/50] 已索引: 40_Mage-Flow_An_Efficient_Native-Resolution_Foundation_Model_for_Image_Ge.pdf -> 139 块 / 59 页
+[ 26/50] 已索引: 13_Language_Models_are_Few-Shot_Learners.pdf -> 224 块 / 75 页
+[ 27/50] 已索引: 17_The_Llama_3_Herd_of_Models.pdf -> 314 块 / 92 页
+[ 28/50] 已索引: 18_DeepSeek-R1_Incentivizing_Reasoning_Capability_in_LLMs_via_Reinforceme.pdf -> 200 块 / 86 页
+[ 29/50] 已索引: 19_Qwen3_Technical_Report.pdf -> 102 块 / 35 页
+[ 30/50] 已索引: 20_DeepSeek-V4_Towards_Highly_Efficient_Million-Token_Context_Intelligenc.pdf -> 155 块 / 58 页
+[ 31/50] 已索引: 25_Visual_Instruction_Tuning.pdf -> 80 块 / 25 页
+[ 32/50] 已索引: 28_GPT-4_Technical_Report.pdf -> 260 块 / 100 页
+[ 33/50] 已索引: 30_Qwen3-VL_Technical_Report.pdf -> 125 块 / 42 页
+[ 34/50] 已索引: 07_DINOv2_Learning_Robust_Visual_Features_without_Supervision.pdf -> 96 块 / 32 页
+[ 35/50] 已索引: 21_Learning_Transferable_Visual_Models_From_Natural_Language_Supervision.pdf -> 207 块 / 48 页
+[ 36/50] 已索引: 22_BLIP_Bootstrapping_Language-Image_Pre-training_for_Unified_Vision-Lang.pdf -> 48 块 / 12 页
+[ 37/50] 已索引: 23_BLIP-2_Bootstrapping_Language-Image_Pre-training_with_Frozen_Image_Enc.pdf -> 45 块 / 13 页
+[ 38/50] 已索引: 24_Flamingo_a_Visual_Language_Model_for_Few-Shot_Learning.pdf -> 171 块 / 54 页
+[ 39/50] 已索引: 26_Sigmoid_Loss_for_Language_Image_Pre-Training.pdf -> 64 块 / 17 页
+[ 40/50] 已索引: 29_SigLIP_2_Multilingual_Vision-Language_Encoders_with_Improved_Semantic_.pdf -> 60 块 / 20 页
+[ 41/50] 已索引: 48_V-JEPA_2_Self-Supervised_Video_Models_Enable_Understanding_Prediction_.pdf -> 158 块 / 48 页
+[ 42/50] 已索引: 11_Attention_Is_All_You_Need.pdf -> 36 块 / 15 页
+[ 43/50] 已索引: 12_BERT_Pre-training_of_Deep_Bidirectional_Transformers_for_Language_Unde.pdf -> 58 块 / 16 页
+[ 44/50] 已索引: 14_Sentence-BERT_Sentence_Embeddings_using_Siamese_BERT-Networks.pdf -> 38 块 / 11 页
+[ 45/50] 已索引: 15_Dense_Passage_Retrieval_for_Open-Domain_Question_Answering.pdf -> 51 块 / 13 页
+[ 46/50] 已索引: 16_Retrieval-Augmented_Generation_for_Knowledge-Intensive_NLP_Tasks.pdf -> 58 块 / 19 页
+[ 47/50] 已索引: 41_Playing_Atari_with_Deep_Reinforcement_Learning.pdf -> 34 块 / 9 页
+[ 48/50] 已索引: 42_Proximal_Policy_Optimization_Algorithms.pdf -> 26 块 / 12 页
+[ 49/50] 已索引: 43_Soft_Actor-Critic_Off-Policy_Maximum_Entropy_Deep_Reinforcement_Learni.pdf -> 48 块 / 14 页
+[ 50/50] 已索引: 44_World_Models.pdf -> 76 块 / 21 页
+
+索引完成: 新索引 50 篇，跳过 0 篇，失败 0 篇，共 5099 个向量块，用时 221.2s

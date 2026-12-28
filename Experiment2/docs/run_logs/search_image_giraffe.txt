@@ -1,0 +1,11 @@
+[提示] 项目路径含中文，ChromaDB 在中文路径下无法持久化，向量库自动存放于: C:\Users\dell\AppData\Local\LocalMultimodalAgent\data
+查询: a giraffe
+最匹配的 3 张图像:
+
+[1] 000000000025.jpg   相似度: 0.2942   尺寸: 640x426
+    路径: d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\images\coco128\images\train2017\000000000025.jpg
+[2] 000000000072.jpg   相似度: 0.2891   尺寸: 427x640
+    路径: d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\images\coco128\images\train2017\000000000072.jpg
+[3] 000000000144.jpg   相似度: 0.2769   尺寸: 640x480
+    路径: d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\images\coco128\images\train2017\000000000144.jpg
+

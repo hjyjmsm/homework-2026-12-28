@@ -1,0 +1,110 @@
+[提示] 项目路径含中文，ChromaDB 在中文路径下无法持久化，向量库自动存放于: C:\Users\dell\AppData\Local\LocalMultimodalAgent\data
+扫描目录: D:\000gfiles\26-11\周四多模态\LocalMultimodalAgent\datasets\papers_corpus
+候选主题: CV, NLP, RL, Multimodal, Generative, Embodied, LLM
+共发现 PDF 50 篇，其中已在目标主题目录中 0 篇（跳过），待整理 50 篇
+
+[ 1/50] 01_Deep_Residual_Learning_for_Image_Recognition.pdf  ->  CV/  (余弦相似度 0.649（次高: Generative=0.550, Multimodal=0.548）)
+[ 2/50] 02_An_Image_is_Worth_16x16_Words_Transformers_for_Image_Recognition_at_Sc.pdf  ->  CV/  (余弦相似度 0.596（次高: NLP=0.593, Generative=0.557）)
+[ 3/50] 03_You_Only_Look_Once_Unified_Real-Time_Object_Detection.pdf  ->  CV/  (余弦相似度 0.643（次高: Multimodal=0.544, Generative=0.542）)
+[ 4/50] 04_End-to-End_Object_Detection_with_Transformers.pdf  ->  CV/  (余弦相似度 0.571（次高: NLP=0.531, Generative=0.514）)
+[ 5/50] 05_Mask_R-CNN.pdf  ->  CV/  (余弦相似度 0.641（次高: Generative=0.496, NLP=0.493）)
+[ 6/50] 06_Masked_Autoencoders_Are_Scalable_Vision_Learners.pdf  ->  CV/  (余弦相似度 0.605（次高: Multimodal=0.576, Generative=0.572）)
+[ 7/50] 07_DINOv2_Learning_Robust_Visual_Features_without_Supervision.pdf  ->  Multimodal/  (余弦相似度 0.591（次高: CV=0.562, LLM=0.558）)
+[ 8/50] 08_DINOv3.pdf  ->  CV/  (余弦相似度 0.561（次高: Generative=0.540, LLM=0.526）)
+[ 9/50] 09_Segment_Anything.pdf  ->  CV/  (余弦相似度 0.560（次高: Generative=0.505, LLM=0.503）)
+[10/50] 10_SAM_3_Segment_Anything_with_Concepts.pdf  ->  CV/  (余弦相似度 0.576（次高: Generative=0.515, LLM=0.509）)
+[11/50] 11_Attention_Is_All_You_Need.pdf  ->  NLP/  (余弦相似度 0.541（次高: Generative=0.533, CV=0.503）)
+[12/50] 12_BERT_Pre-training_of_Deep_Bidirectional_Transformers_for_Language_Unde.pdf  ->  NLP/  (余弦相似度 0.672（次高: LLM=0.604, Embodied=0.548）)
+[13/50] 13_Language_Models_are_Few-Shot_Learners.pdf  ->  LLM/  (余弦相似度 0.657（次高: NLP=0.534, RL=0.528）)
+[14/50] 14_Sentence-BERT_Sentence_Embeddings_using_Siamese_BERT-Networks.pdf  ->  NLP/  (余弦相似度 0.605（次高: LLM=0.516, Generative=0.440）)
+[15/50] 15_Dense_Passage_Retrieval_for_Open-Domain_Question_Answering.pdf  ->  NLP/  (余弦相似度 0.577（次高: LLM=0.548, Generative=0.523）)
+[16/50] 16_Retrieval-Augmented_Generation_for_Knowledge-Intensive_NLP_Tasks.pdf  ->  NLP/  (余弦相似度 0.606（次高: LLM=0.603, Generative=0.590）)
+[17/50] 17_The_Llama_3_Herd_of_Models.pdf  ->  LLM/  (余弦相似度 0.642（次高: Embodied=0.535, NLP=0.532）)
+[18/50] 18_DeepSeek-R1_Incentivizing_Reasoning_Capability_in_LLMs_via_Reinforceme.pdf  ->  LLM/  (余弦相似度 0.659（次高: RL=0.587, NLP=0.575）)
+[19/50] 19_Qwen3_Technical_Report.pdf  ->  LLM/  (余弦相似度 0.639（次高: NLP=0.538, Generative=0.516）)
+[20/50] 20_DeepSeek-V4_Towards_Highly_Efficient_Million-Token_Context_Intelligenc.pdf  ->  LLM/  (余弦相似度 0.583（次高: NLP=0.508, Multimodal=0.491）)
+[21/50] 21_Learning_Transferable_Visual_Models_From_Natural_Language_Supervision.pdf  ->  Multimodal/  (余弦相似度 0.598（次高: LLM=0.594, CV=0.582）)
+[22/50] 22_BLIP_Bootstrapping_Language-Image_Pre-training_for_Unified_Vision-Lang.pdf  ->  Multimodal/  (余弦相似度 0.667（次高: LLM=0.559, Generative=0.550）)
+[23/50] 23_BLIP-2_Bootstrapping_Language-Image_Pre-training_with_Frozen_Image_Enc.pdf  ->  Multimodal/  (余弦相似度 0.667（次高: LLM=0.558, Embodied=0.536）)
+[24/50] 24_Flamingo_a_Visual_Language_Model_for_Few-Shot_Learning.pdf  ->  Multimodal/  (余弦相似度 0.623（次高: LLM=0.579, Generative=0.535）)
+[25/50] 25_Visual_Instruction_Tuning.pdf  ->  LLM/  (余弦相似度 0.701（次高: Multimodal=0.641, Embodied=0.558）)
+[26/50] 26_Sigmoid_Loss_for_Language_Image_Pre-Training.pdf  ->  Multimodal/  (余弦相似度 0.616（次高: LLM=0.572, NLP=0.488）)
+[27/50] 27_Florence-2_Advancing_a_Unified_Representation_for_a_Variety_of_Vision_.pdf  ->  CV/  (余弦相似度 0.576（次高: Multimodal=0.571, Generative=0.558）)
+[28/50] 28_GPT-4_Technical_Report.pdf  ->  LLM/  (余弦相似度 0.610（次高: NLP=0.573, Generative=0.560）)
+[29/50] 29_SigLIP_2_Multilingual_Vision-Language_Encoders_with_Improved_Semantic_.pdf  ->  Multimodal/  (余弦相似度 0.605（次高: LLM=0.578, CV=0.571）)
+[30/50] 30_Qwen3-VL_Technical_Report.pdf  ->  LLM/  (余弦相似度 0.591（次高: Multimodal=0.579, Generative=0.548）)
+[31/50] 31_Auto-Encoding_Variational_Bayes.pdf  ->  Generative/  (余弦相似度 0.548（次高: Multimodal=0.521, NLP=0.514）)
+[32/50] 32_Generative_Adversarial_Networks.pdf  ->  Generative/  (余弦相似度 0.615（次高: RL=0.594, LLM=0.570）)
+[33/50] 33_Denoising_Diffusion_Probabilistic_Models.pdf  ->  Generative/  (余弦相似度 0.654（次高: LLM=0.527, CV=0.513）)
+[34/50] 34_Denoising_Diffusion_Implicit_Models.pdf  ->  Generative/  (余弦相似度 0.619（次高: LLM=0.529, NLP=0.505）)
+[35/50] 35_High-Resolution_Image_Synthesis_with_Latent_Diffusion_Models.pdf  ->  Generative/  (余弦相似度 0.661（次高: LLM=0.539, CV=0.532）)
+[36/50] 36_Scalable_Diffusion_Models_with_Transformers.pdf  ->  Generative/  (余弦相似度 0.622（次高: CV=0.568, LLM=0.545）)
+[37/50] 37_Flow_Matching_for_Generative_Modeling.pdf  ->  Generative/  (余弦相似度 0.678（次高: LLM=0.575, NLP=0.509）)
+[38/50] 38_Flow_Straight_and_Fast_Learning_to_Generate_and_Transfer_Data_with_Rec.pdf  ->  Generative/  (余弦相似度 0.615（次高: NLP=0.495, LLM=0.487）)
+[39/50] 39_Wan_Open_and_Advanced_Large-Scale_Video_Generative_Models.pdf  ->  Generative/  (余弦相似度 0.580（次高: LLM=0.489, CV=0.478）)
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+[40/50] 40_Mage-Flow_An_Efficient_Native-Resolution_Foundation_Model_for_Image_Ge.pdf  ->  Generative/  (余弦相似度 0.637（次高: CV=0.500, Multimodal=0.486）)
+[41/50] 41_Playing_Atari_with_Deep_Reinforcement_Learning.pdf  ->  RL/  (余弦相似度 0.635（次高: Embodied=0.569, LLM=0.556）)
+[42/50] 42_Proximal_Policy_Optimization_Algorithms.pdf  ->  RL/  (余弦相似度 0.636（次高: LLM=0.537, Multimodal=0.517）)
+[43/50] 43_Soft_Actor-Critic_Off-Policy_Maximum_Entropy_Deep_Reinforcement_Learni.pdf  ->  RL/  (余弦相似度 0.626（次高: Embodied=0.508, LLM=0.494）)
+[44/50] 44_World_Models.pdf  ->  RL/  (余弦相似度 0.591（次高: Generative=0.535, LLM=0.522）)
+[45/50] 45_RT-2_Vision-Language-Action_Models_Transfer_Web_Knowledge_to_Robotic_C.pdf  ->  Embodied/  (余弦相似度 0.642（次高: LLM=0.560, NLP=0.552）)
+[46/50] 46_OpenVLA_An_Open-Source_Vision-Language-Action_Model.pdf  ->  Embodied/  (余弦相似度 0.625（次高: LLM=0.575, Multimodal=0.548）)
+[47/50] 47_π₀_A_Vision-Language-Action_Flow_Model_for_General_Robot_Control.pdf  ->  Embodied/  (余弦相似度 0.636（次高: LLM=0.590, Multimodal=0.570）)
+[48/50] 48_V-JEPA_2_Self-Supervised_Video_Models_Enable_Understanding_Prediction_.pdf  ->  Multimodal/  (余弦相似度 0.557（次高: Embodied=0.548, Generative=0.538）)
+[49/50] 49_V-JEPA_2_1_Unlocking_Dense_Features_in_Video_Self-Supervised_Learning.pdf  ->  CV/  (余弦相似度 0.587（次高: Multimodal=0.585, LLM=0.558）)
+[50/50] 50_Qwen-VLA_Unifying_Vision-Language-Action_Modeling_across_Tasks_Environ.pdf  ->  Embodied/  (余弦相似度 0.656（次高: Multimodal=0.579, LLM=0.567）)
+
+整理统计:
+  CV: 11 篇
+  NLP: 5 篇
+  RL: 4 篇
+  Multimodal: 8 篇
+  Generative: 10 篇
+  Embodied: 4 篇
+  LLM: 8 篇
+  成功移动: 50，失败: 0，跳过(已整理): 0
+
+整理后的目录结构:
+  CV/  (11 篇)
+    - 01_Deep_Residual_Learning_for_Image_Recognition.pdf
+    - 02_An_Image_is_Worth_16x16_Words_Transformers_for_Image_Recognition_at_Sc.pdf
+    - 03_You_Only_Look_Once_Unified_Real-Time_Object_Detection.pdf
+    - ... 共 11 篇
+  NLP/  (5 篇)
+    - 11_Attention_Is_All_You_Need.pdf
+    - 12_BERT_Pre-training_of_Deep_Bidirectional_Transformers_for_Language_Unde.pdf
+    - 14_Sentence-BERT_Sentence_Embeddings_using_Siamese_BERT-Networks.pdf
+    - ... 共 5 篇
+  RL/  (4 篇)
+    - 41_Playing_Atari_with_Deep_Reinforcement_Learning.pdf
+    - 42_Proximal_Policy_Optimization_Algorithms.pdf
+    - 43_Soft_Actor-Critic_Off-Policy_Maximum_Entropy_Deep_Reinforcement_Learni.pdf
+    - ... 共 4 篇
+  Multimodal/  (8 篇)
+    - 07_DINOv2_Learning_Robust_Visual_Features_without_Supervision.pdf
+    - 21_Learning_Transferable_Visual_Models_From_Natural_Language_Supervision.pdf
+    - 22_BLIP_Bootstrapping_Language-Image_Pre-training_for_Unified_Vision-Lang.pdf
+    - ... 共 8 篇
+  Generative/  (10 篇)
+    - 31_Auto-Encoding_Variational_Bayes.pdf
+    - 32_Generative_Adversarial_Networks.pdf
+    - 33_Denoising_Diffusion_Probabilistic_Models.pdf
+    - ... 共 10 篇
+  Embodied/  (4 篇)
+    - 45_RT-2_Vision-Language-Action_Models_Transfer_Web_Knowledge_to_Robotic_C.pdf
+    - 46_OpenVLA_An_Open-Source_Vision-Language-Action_Model.pdf
+    - 47_π₀_A_Vision-Language-Action_Flow_Model_for_General_Robot_Control.pdf
+    - ... 共 4 篇
+  LLM/  (8 篇)
+    - 13_Language_Models_are_Few-Shot_Learners.pdf
+    - 17_The_Llama_3_Herd_of_Models.pdf
+    - 18_DeepSeek-R1_Incentivizing_Reasoning_Capability_in_LLMs_via_Reinforceme.pdf
+    - ... 共 8 篇

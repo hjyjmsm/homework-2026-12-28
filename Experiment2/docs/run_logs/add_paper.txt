@@ -1,0 +1,8 @@
+[提示] 项目路径含中文，ChromaDB 在中文路径下无法持久化，向量库自动存放于: C:\Users\dell\AppData\Local\LocalMultimodalAgent\data
+论文: new_paper.pdf
+识别标题: DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning
+候选主题: CV, NLP, RL
+分类结果: RL  （依据: 余弦相似度 0.587（次高: NLP=0.575, CV=0.519））
+目标目录: D:\000gfiles\26-11\周四多模态\LocalMultimodalAgent\datasets\_demo_add\RL
+已移动到: D:\000gfiles\26-11\周四多模态\LocalMultimodalAgent\datasets\_demo_add\RL\new_paper.pdf
+索引已同步更新。

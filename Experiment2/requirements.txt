@@ -1,0 +1,20 @@
+# 本地 AI 智能文献与图像管理助手 —— Python 依赖
+# 已验证环境：Python 3.12 + torch 2.5.0+cu121（CPU 亦可运行，速度较慢）
+# 安装：pip install -r requirements.txt
+torch>=2.1
+torchvision>=0.16
+# 注意：transformers 5.x 需要 torch>=2.6；与 torch 2.5 搭配请使用下面这组已验证版本
+transformers==4.46.3
+tokenizers==0.20.4
+huggingface_hub==0.36.2
+sentence-transformers==3.4.1
+chromadb>=1.0
+pymupdf>=1.24
+pillow>=10.0
+numpy>=1.26
+requests>=2.31
+# chromadb 依赖链（若环境里 rpds 模块缺失导致导入报错，可显式安装这组）
+jsonschema>=4.20
+referencing
+rpds-py
+attrs

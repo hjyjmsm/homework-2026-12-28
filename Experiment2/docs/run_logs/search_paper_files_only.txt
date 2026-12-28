@@ -1,0 +1,5 @@
+[提示] 项目路径含中文，ChromaDB 在中文路径下无法持久化，向量库自动存放于: C:\Users\dell\AppData\Local\LocalMultimodalAgent\data
+检索到 3 篇相关论文（仅文件列表）:
+  d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\papers_corpus\cv\10_sam_3_segment_anything_with_concepts.pdf
+  d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\papers_corpus\nlp\16_retrieval-augmented_generation_for_knowledge-intensive_nlp_tasks.pdf
+  d:\000gfiles\26-11\周四多模态\localmultimodalagent\datasets\papers_corpus\llm\20_deepseek-v4_towards_highly_efficient_million-token_context_intelligenc.pdf

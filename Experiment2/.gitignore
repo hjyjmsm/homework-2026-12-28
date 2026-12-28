@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 本地运行数据：向量库、索引清单、下载的数据集与模型（可按 README 重新生成）
+data/
+datasets/
+models/
+
+# 模型缓存 / 临时文件
+*.part
+.DS_Store
+Thumbs.db

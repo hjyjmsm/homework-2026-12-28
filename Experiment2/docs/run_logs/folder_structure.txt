@@ -1,0 +1,22 @@
+datasets\papers_corpus  (共 7 个主题子目录, 50 篇 PDF；每个目录列出前 2 个文件)
+CV\  (11 篇)
+    01_Deep_Residual_Learning_for_Image_Recognition.pdf
+    02_An_Image_is_Worth_16x16_Words_Transformers_for_Image_Recognition_at_Sc.pdf
+Embodied\  (4 篇)
+    45_RT-2_Vision-Language-Action_Models_Transfer_Web_Knowledge_to_Robotic_C.pdf
+    46_OpenVLA_An_Open-Source_Vision-Language-Action_Model.pdf
+Generative\  (10 篇)
+    31_Auto-Encoding_Variational_Bayes.pdf
+    32_Generative_Adversarial_Networks.pdf
+LLM\  (8 篇)
+    13_Language_Models_are_Few-Shot_Learners.pdf
+    17_The_Llama_3_Herd_of_Models.pdf
+Multimodal\  (8 篇)
+    07_DINOv2_Learning_Robust_Visual_Features_without_Supervision.pdf
+    21_Learning_Transferable_Visual_Models_From_Natural_Language_Supervision.pdf
+NLP\  (5 篇)
+    11_Attention_Is_All_You_Need.pdf
+    12_BERT_Pre-training_of_Deep_Bidirectional_Transformers_for_Language_Unde.pdf
+RL\  (4 篇)
+    41_Playing_Atari_with_Deep_Reinforcement_Learning.pdf
+    42_Proximal_Policy_Optimization_Algorithms.pdf
