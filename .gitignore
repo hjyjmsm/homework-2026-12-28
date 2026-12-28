@@ -1,2 +1,7 @@
 .DS_Store
 Thumbs.db
+
+# 作业1 原始数据（441 张图片、标注 json、压缩包约 53MB，不入库）
+Experiment1/Experiment1/
+Experiment1/__MACOSX/
+Experiment1/*.zip

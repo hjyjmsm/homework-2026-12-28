@@ -1,11 +1,18 @@
 # 多模态课程作业仓库（Homework 2026）
 
-本仓库用于提交《多模态》课程作业，当前包含两次作业的目录规划：
+本仓库用于提交《多模态》课程作业，当前包含两次作业：
 
 | 作业 | 内容 | 位置 |
 |---|---|---|
-| 作业 1 | 待上传 | `Experiment1/`（占位） |
+| 作业 1 | 实验一：基于多模态模型的噪声标签检测（CLIP 零样本） | [`Experiment1/`](Experiment1/) |
 | 作业 2 | 本地 AI 智能文献与图像管理助手（Local Multimodal AI Agent） | [`Experiment2/`](Experiment2/) |
+
+## 作业 1 快速导航
+
+- **项目说明 / 文件索引 / 复现方式**：[`Experiment1/README.md`](Experiment1/README.md)
+- **实验报告**：[`Experiment1/实验报告.md`](Experiment1/实验报告.md)
+- **最终答案**：[`Experiment1/outputs/noisy_labels.csv`](Experiment1/outputs/noisy_labels.csv)、[`Experiment1/outputs/noisy_labels.json`](Experiment1/outputs/noisy_labels.json)
+- **检测流程**：[`Experiment1/run_clip_detection.py`](Experiment1/run_clip_detection.py)；独立验证：[`Experiment1/check_consistency.py`](Experiment1/check_consistency.py)；结果整理与绘图：[`Experiment1/make_results.py`](Experiment1/make_results.py)、[`Experiment1/make_figures.py`](Experiment1/make_figures.py)
 
 ## 作业 2 快速导航
 
@@ -21,14 +28,21 @@
 
 ## 数据与模型说明
 
-为保证仓库轻量，测试数据（附录 50 篇 arXiv 论文、COCO128 图片）、模型权重、虚拟环境与向量库均未提交，获取与重建方式见 [`Experiment2/README.md`](Experiment2/README.md) 第五节。运行环境：Windows 11 + Python 3.12 + PyTorch 2.5.0 (CUDA 12.1)。
+为保证仓库轻量，作业 1 的原始数据（441 张图片与标注文件，约 53MB）和作业 2 的测试数据（50 篇 arXiv 论文、COCO128 图片）、模型权重、虚拟环境与向量库均未提交；获取与重建方式分别见 [`Experiment1/README.md`](Experiment1/README.md) 和 [`Experiment2/README.md`](Experiment2/README.md) 第五节。
 
 ## 目录结构
 
 ```text
 .
 ├── README.md                 # 本文件（作业总目录）
-├── Experiment1/              # 作业 1（待上传）
+├── Experiment1/              # 作业 1：CLIP 零样本噪声标签检测
+│   ├── README.md             # 说明与复现步骤
+│   ├── 实验报告.md
+│   ├── run_clip_detection.py # CLIP 检测主流程
+│   ├── check_consistency.py  # synset 一致性交叉验证
+│   ├── make_results.py       # 结果整理
+│   ├── make_figures.py       # 绘图
+│   └── outputs/              # 最终 50 张清单、全部 441 张得分、验证结果与配图
 └── Experiment2/              # 作业 2：Local Multimodal AI Agent
     ├── main.py               # 统一命令行入口（6 个子命令）
     ├── requirements.txt
